@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJI Drones | Technology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-row">
+            <a href="index.html" class="logo">DJI <span>PRO</span></a>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="technology.html" class="active">Technology</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-btn" id="themeBtn">Night Mode</button>
+                <a href="products.html" class="btn">Buy Now ↗</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner banner-tech">
+            <div class="container">
+                <p class="tag">ENGINEERING</p>
+                <h1>Smart inside</h1>
+                <p>Explore DJI flight systems and try our interactive flight simulator.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <span class="label">FEATURES</span>
+                <h2>Core flight technologies</h2>
+
+                <div class="features">
+                    <div class="feature">
+                        <span class="num">01</span>
+                        <h3>360° Vision</h3>
+                        <span class="label">AUTO BRAKE</span>
+                    </div>
+                    <div class="feature">
+                        <span class="num">02</span>
+                        <h3>Smart RTH</h3>
+                        <span class="label">GPS HOME</span>
+                    </div>
+                    <div class="feature">
+                        <span class="num">03</span>
+                        <h3>3-Axis Gimbal</h3>
+                        <span class="label">0.01° STABLE</span>
+                    </div>
+                    <div class="feature">
+                        <span class="num">04</span>
+                        <h3>ActiveTrack</h3>
+                        <span class="label">AI FOLLOW</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section dark" id="simulator">
+            <div class="container">
+                <span class="label">MINI GAME</span>
+                <h2>DJI Flight Simulator</h2>
+                <p class="desc">Fly with the buttons or W, A, S, D keys — collect GPS targets and snap 4K photos!</p>
+
+                <div class="sim-box">
+                    <div class="sim-sky" id="simSky">
+                        <div class="sim-hud">
+                            <span>STATUS: <strong id="simStatus">FLYING</strong></span>
+                            <span>ALTITUDE: <strong id="simAlt">55</strong> m</span>
+                            <span>BATTERY: <strong id="simBat">100</strong>%</span>
+                            <span>SCORE: <strong id="simScore">0</strong></span>
+                            <span>PHOTOS: <strong id="simPhotos">0</strong></span>
+                        </div>
+
+                        <div class="sim-target" id="simTarget">GPS</div>
+
+                        <div class="sim-drone" id="simDrone">DJI</div>
+
+                        <p class="sim-toast" id="simToast">Fly to the yellow GPS circle!</p>
+                    </div>
+
+                    <div class="sim-controls">
+                        <div class="dpad">
+                            <button class="sim-btn" id="btnUp">↑ Up (W)</button>
+                            <div class="dpad-mid">
+                                <button class="sim-btn" id="btnLeft">← Left (A)</button>
+                                <button class="sim-btn" id="btnDown">↓ Down (S)</button>
+                                <button class="sim-btn" id="btnRight">→ Right (D)</button>
+                            </div>
+                        </div>
+
+                        <div class="sim-actions">
+                            <button class="btn" id="btnPhoto">Take 4K Photo</button>
+                            <button class="btn btn-gray" id="btnHome">Return Home</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section gray">
+            <div class="container about-row">
+                <img src="controller.jpg" alt="DJI remote controller" class="about-img">
+
+                <div class="about-text">
+                    <span class="label">FOR BEGINNERS</span>
+                    <h2>How to start flying</h2>
+                    <ol class="steps">
+                        <li>Charge the battery and RC controller.</li>
+                        <li>Open DJI Fly app and check GPS signal.</li>
+                        <li>Choose an open area away from crowds.</li>
+                        <li>Press Take Off and fly smoothly.</li>
+                        <li>Press Return Home for automatic landing.</li>
+                    </ol>
+                    <a href="https://www.dji.com/downloads/djiapp/dji-fly" target="_blank" class="btn">Get DJI Fly ↗</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-row">
+            <div>
+                <a href="index.html" class="logo">DJI <span>PRO</span></a>
+                <p class="footer-text">JIHC Project Fair 2026 • Taraz</p>
+            </div>
+            <ul class="footer-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="technology.html">Technology</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="https://www.dji.com" target="_blank">dji.com</a></li>
+            </ul>
+        </div>
+        <p class="copy">© 2026 DJI Drones. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

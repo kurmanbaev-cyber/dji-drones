@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJI Drones | Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-row">
+            <a href="index.html" class="logo">DJI <span>PRO</span></a>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="technology.html">Technology</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-btn" id="themeBtn">Night Mode</button>
+                <a href="products.html" class="btn">Buy Now ↗</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner banner-products">
+            <div class="container">
+                <p class="tag">SHOP</p>
+                <h1>All DJI Drones</h1>
+                <p>Use promo code JIHC2026 in the cart for an instant -20% discount!</p>
+            </div>
+        </section>
+
+        <section class="section dark">
+            <div class="container">
+                <div class="shop-bar">
+                    <div class="filter-buttons">
+                        <button class="filter-btn active-filter" data-type="all">All (6)</button>
+                        <button class="filter-btn" data-type="mini">Mini Series</button>
+                        <button class="filter-btn" data-type="air">Air Series</button>
+                        <button class="filter-btn" data-type="pro">Mavic Pro</button>
+                    </div>
+
+                    <div class="cart-box">
+                        <input type="text" id="promoInput" class="promo-input" placeholder="JIHC2026">
+                        <button class="clear-cart-btn" id="applyPromoBtn">Apply</button>
+                        <span>Cart: <strong id="cartCount">0</strong> (<strong id="cartTotal">0</strong> ₸)</span>
+                        <button class="clear-cart-btn" id="clearCartBtn">Clear</button>
+                    </div>
+                </div>
+
+                <div class="cards" id="productCards">
+                    <div class="card" data-category="mini">
+                        <span class="badge">NEW</span>
+                        <img src="drone-mini2.jpg" alt="DJI Mini 2">
+                        <h3>DJI Mini 2</h3>
+                        <div class="card-spec-pills">
+                            <span>4K</span>
+                            <span>31 min</span>
+                            <span>249 g</span>
+                        </div>
+                        <div class="card-bottom">
+                            <p class="price">50.000 ₸</p>
+                            <button class="btn add-cart-btn" data-price="50000">Add ↗</button>
+                        </div>
+                    </div>
+
+                    <div class="card" data-category="air">
+                        <img src="drone-air2.jpg" alt="DJI Air 2">
+                        <h3>DJI Air 2</h3>
+                        <div class="card-spec-pills">
+                            <span>4K 60fps</span>
+                            <span>34 min</span>
+                            <span>570 g</span>
+                        </div>
+                        <div class="card-bottom">
+                            <p class="price">130.000 ₸</p>
+                            <button class="btn add-cart-btn" data-price="130000">Add ↗</button>
+                        </div>
+                    </div>
+
+                    <div class="card" data-category="mini">
+                        <span class="badge">HOT</span>
+                        <img src="drone-mini3pro.jpg" alt="DJI Mini 3 Pro">
+                        <h3>DJI Mini 3 Pro</h3>
+                        <div class="card-spec-pills">
+                            <span>4K HDR</span>
+                            <span>34 min</span>
+                            <span>249 g</span>
+                        </div>
+                        <div class="card-bottom">
+                            <p class="price">85.000 ₸</p>
+                            <button class="btn add-cart-btn" data-price="85000">Add ↗</button>
+                        </div>
+                    </div>
+
+                    <div class="card" data-category="air">
+                        <img src="drone-air3.jpg" alt="DJI Air 3">
+                        <h3>DJI Air 3</h3>
+                        <div class="card-spec-pills">
+                            <span>Dual 4K</span>
+                            <span>46 min</span>
+                            <span>20 km</span>
+                        </div>
+                        <div class="card-bottom">
+                            <p class="price">150.000 ₸</p>
+                            <button class="btn add-cart-btn" data-price="150000">Add ↗</button>
+                        </div>
+                    </div>
+
+                    <div class="card" data-category="pro">
+                        <img src="mavic-pro.jpg" alt="DJI Mavic Pro">
+                        <h3>DJI Mavic Pro</h3>
+                        <div class="card-spec-pills">
+                            <span>4K</span>
+                            <span>30 min</span>
+                            <span>734 g</span>
+                        </div>
+                        <div class="card-bottom">
+                            <p class="price">200.000 ₸</p>
+                            <button class="btn add-cart-btn" data-price="200000">Add ↗</button>
+                        </div>
+                    </div>
+
+                    <div class="card" data-category="pro">
+                        <span class="badge">PRO</span>
+                        <img src="drone-mavic3.jpg" alt="DJI Mavic 3">
+                        <h3>DJI Mavic 3</h3>
+                        <div class="card-spec-pills">
+                            <span>5.1K</span>
+                            <span>45 min</span>
+                            <span>15 km</span>
+                        </div>
+                        <div class="card-bottom">
+                            <p class="price">300.000 ₸</p>
+                            <button class="btn add-cart-btn" data-price="300000">Add ↗</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <span class="label">COMPARE</span>
+                <h2>Technical comparison</h2>
+
+                <div class="table-wrap">
+                    <table>
+                        <tr>
+                            <th>Model</th>
+                            <th>Weight</th>
+                            <th>Flight time</th>
+                            <th>Camera</th>
+                            <th>Price</th>
+                        </tr>
+                        <tr>
+                            <td><strong>DJI Mini 2</strong></td>
+                            <td>249 g</td>
+                            <td>31 min</td>
+                            <td>4K</td>
+                            <td>199.000₸</td>
+                        </tr>
+                        <tr>
+                            <td><strong>DJI Air 2</strong></td>
+                            <td>570 g</td>
+                            <td>34 min</td>
+                            <td>4K</td>
+                            <td>210.000₸</td>
+                        </tr>
+                        <tr>
+                            <td><strong>DJI Mini 3 Pro</strong></td>
+                            <td>249 g</td>
+                            <td>34 min</td>
+                            <td>4K HDR</td>
+                            <td>470.000₸</td>
+                        </tr>
+                        <tr>
+                            <td><strong>DJI Air 3</strong></td>
+                            <td>720 g</td>
+                            <td>46 min</td>
+                            <td>4K, 2 cameras</td>
+                            <td>156.000₸</td>
+                        </tr>
+                        <tr>
+                            <td><strong>DJI Mavic 3</strong></td>
+                            <td>895 g</td>
+                            <td>45 min</td>
+                            <td>5.1K Hasselblad</td>
+                            <td>60.000₸</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-row">
+            <div>
+                <a href="index.html" class="logo">DJI <span>PRO</span></a>
+                <p class="footer-text">JIHC Project Fair 2026 • Taraz</p>
+            </div>
+            <ul class="footer-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="technology.html">Technology</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="https://www.dji.com" target="_blank">dji.com</a></li>
+            </ul>
+        </div>
+        <p class="copy">© 2026 DJI Drones. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
